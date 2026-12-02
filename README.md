@@ -7,7 +7,7 @@
 
 # 2. Depend on
 
-#### - [utilx9](https://github.com/lankahsu520/utilx9)
+#### - [utilsX9](https://github.com/lankahsu520/utilsX9)
 #### - [AWS SDK (C++)](https://www.silabs.com/wireless/z-wave) (aws-sdk-cpp-1.10.9)
 
 # 3. Current Status
@@ -121,17 +121,17 @@ Example:
 $ ./awsx_123 -s
 [551701/551701] aws_s3_demo:201 - __________ Enter __________
 [551701/551701] aws_s3_demo:209 - >>>>> s3_put_object (local -> bucket/key) <<<<<
-[551701/551701] s3_put_object:183 - (localname: README.md -> bucket: utilx9/love_letter_s3.txt)
-[551701/551701] s3_put_object:202 - PutObject ok !!! (localname: README.md -> bucket: utilx9/love_letter_s3.txt)
+[551701/551701] s3_put_object:183 - (localname: README.md -> bucket: demox9/love_letter_s3.txt)
+[551701/551701] s3_put_object:202 - PutObject ok !!! (localname: README.md -> bucket: demox9/love_letter_s3.txt)
 [551701/551701] aws_s3_demo:215 - >>>>> s3_get_object (bucket/key -> local) <<<<<
-[551701/551701] s3_get_object:139 - (bucket: utilx9/love_letter_s3.txt -> localname: love_letter.txt)
-[551701/551701] s3_get_object:152 - GetObject ok !!! (bucket: utilx9/love_letter_s3.txt -> saveto: love_letter.txt)
+[551701/551701] s3_get_object:139 - (bucket: demox9/love_letter_s3.txt -> localname: love_letter.txt)
+[551701/551701] s3_get_object:152 - GetObject ok !!! (bucket: demox9/love_letter_s3.txt -> saveto: love_letter.txt)
 [551701/551701] aws_s3_demo:221 - >>>>> s3_copy_object (bucket/key -> bucket/key) <<<<<
-[551701/551701] s3_copy_object:55 - (bucket: utilx9/love_letter_cpy.txt -> bucket: utilx9/love_letter_bak.txt)
-[551701/551701] s3_copy_object:68 - CopyObject ok !!! (bucket: utilx9/love_letter_cpy.txt -> bucket: utilx9/love_letter_bak.txt)
+[551701/551701] s3_copy_object:55 - (bucket: demox9/love_letter_cpy.txt -> bucket: demox9/love_letter_bak.txt)
+[551701/551701] s3_copy_object:68 - CopyObject ok !!! (bucket: demox9/love_letter_cpy.txt -> bucket: demox9/love_letter_bak.txt)
 [551701/551701] aws_s3_demo:227 - >>>>> s3_get_object (bucket/key -> NULL) <<<<<
-[551701/551701] s3_delete_object:97 - (bucket: utilx9/love_letter_bak.txt -> NULL)
-[551701/551701] s3_delete_object:107 - DeleteObject ok !!! (bucket: utilx9/love_letter_bak.txt -> NULL)
+[551701/551701] s3_delete_object:97 - (bucket: demox9/love_letter_bak.txt -> NULL)
+[551701/551701] s3_delete_object:107 - DeleteObject ok !!! (bucket: demox9/love_letter_bak.txt -> NULL)
 [551701/551701] main:412 - Bye-Bye !!!
 
 ```

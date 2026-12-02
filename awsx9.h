@@ -22,7 +22,7 @@
 
 #include <aws/s3/S3Client.h>
 
-#include "utilx9.h"
+#include "utilsx9.h"
 
 #ifdef __cplusplus
 extern "C" {
