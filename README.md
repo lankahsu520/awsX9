@@ -7,8 +7,8 @@
 
 # 2. Depend on
 
-#### - [utilsX9](https://github.com/lankahsu520/utilsX9)
-#### - [AWS SDK (C++)](https://www.silabs.com/wireless/z-wave) (aws-sdk-cpp-1.10.9)
+## - [utilsX9](https://github.com/lankahsu520/utilsX9)
+## - [AWS SDK (C++)](https://www.silabs.com/wireless/z-wave) (aws-sdk-cpp-1.10.9)
 
 # 3. Current Status
 
@@ -93,19 +93,14 @@ flowchart TD
 ```
 # 4. Build
 
-> 已經整合進 [xbox9](https://github.com/lankahsu520/xbox9)，相關步驟請參考 [xbox9](https://github.com/lankahsu520/xbox9)。
-
-   ```bash
-$ pwd
-/work/xbox9
-$ cd user/vendor/aws/awsX9
-$ make distclean
-# update 
+```bash
 $ make
-   ```
+```
+
+> 已經整合進 [xbox520](https://github.com/lankahsu520/xbox520)，相關步驟請參考 [xbox520](https://github.com/lankahsu520/xbox520)。
 
 # 5. Example or Usage
-#### - awsx_123 - an example. to get item from Amazon DynamoDB.
+## - awsx_123 - an example. to get item from Amazon DynamoDB.
 ```bash
 $ ./awsx_123
 Usage: awsx_123
